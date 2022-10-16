@@ -2,7 +2,7 @@
 ## **Introducción a la Programación**
 ### **Taller 1**
 **Nombre**: Oliver Saraguro  **Licenciado**: Rene Rolando Elizalde  **Carrera**: Computación  **Ciclo**: 1 **Tema**:Instalación, configuración del entorno de trabajo.
-## **Pasos para la instalación de Java**
+## **Instalación de Java**
 
 1. Primero entrar a tu navegador de mas confianza y buscar **Java Oracle** o te dejo el enlace https://www.oracle.com/es/java/technologies/downloads/ en donde te va a aparecer esta pagina.
 
