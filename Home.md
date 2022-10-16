@@ -36,7 +36,7 @@
 
 ![image](https://user-images.githubusercontent.com/115806636/196011516-18abfb0f-c21a-4292-89fc-05ddda485a07.png)
 
-*Y hay estara ya Jaba en tu escritorio.
+*Y ya ese sera todo el proceso, ya tienes **Java**.
 
 ![image](https://user-images.githubusercontent.com/115806636/196011623-09e3a69b-5b5e-4c4b-b240-58f50b43b81b.png)
 
