@@ -2,12 +2,15 @@
 ***
 1. En tu navegador de mas confianza busca **python.org download** o aqui te dejo el enlace https://www.python.org/downloads/.
 * Y te aparecerá esta pagina.
+
 ![image](https://user-images.githubusercontent.com/115806636/196272478-f427dbf1-8b64-4707-b301-8756371bf83f.png)
 
 2. Deslizas un poco y encontraras las versiones de **Phyton** y descargas en la que estés interesado.
+
 ![image](https://user-images.githubusercontent.com/115806636/196273586-7624a17b-aee3-4b2e-b0ae-28ff13ea5e0d.png)
 
 *En mi caso necesito la 3.10.
+
 ![image](https://user-images.githubusercontent.com/115806636/196273495-0528c95e-4389-4512-b636-94f78e779676.png)
 
 ## **_Instalacion de Phyton_**
