@@ -16,7 +16,7 @@
 
 ![image](https://user-images.githubusercontent.com/115806636/196274507-410d72a7-c2b3-4f43-9bcd-b780dd5d1b13.png)
 
-2. Te aparacera esta pagina en donde debes seleccionar **Instalar ahora para instalar Phyton con la configuración predeterminada**
+2. Te aparacera esta pagina en donde debes seleccionar **Instalar ahora para instalar Phyton con la configuración predeterminada**.
 
 ![image](https://user-images.githubusercontent.com/115806636/196275115-bcfdb94c-7bde-4c3f-b4c8-91baa5cce7d8.png)
 
